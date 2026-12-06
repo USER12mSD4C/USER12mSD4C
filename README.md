@@ -10,7 +10,7 @@
 - used Arch and nix before, now using gentoo on main PC and comrun7/utms7 on t420
 - Main languages: C, Rust, wand
 
-i love me and me only
+ngl vibecoding aint that bad if you looking at what AI is making
 
 ## Links
 
