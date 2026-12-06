@@ -6,8 +6,8 @@
 
 - Owner of [UTMSit](https://github.com/UTMSit)
 - OS developer
-- and basically retard
-- used Arch and nix before, now using gentoo on main PC and comrun7/utms7 on t420
+- retard
+- gentoo user
 - Main languages: C, Rust, wand
 
 ngl vibecoding aint that bad if you looking at what AI is making
